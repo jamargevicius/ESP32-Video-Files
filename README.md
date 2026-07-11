@@ -30,10 +30,12 @@ I provide files for 2 projects that use the OV5460 camera (though any other coul
    Note that instead of the button, you can use a motion sensor or some other trigger. Also you can change the
    4 second duration in the code by searching on "4 seconds"
 
-2 files provided for each VCS project are: the main.cpp (in the src folder), and the platformio file
+files provided for each of 2 VCS project are: the main.cpp (in the src folder), and the platformio file
+
+Once you create a project in VCS (e.g. calling it email4secVideoOnReset), open the src/mail.cpp file, and copy one of the 2 .cpp files in this github posting.  e.g. main_email4secVideoOnReset.cpp - open it up in a text editor, copy it, and paste it into the new VCS mail.cpp file.  Then do the same for the platform.io file - copy/paste the github posting. 
 
 You must put in the necessary WiFi SSID and passwords for your environment, and provide the email credentials.
-Here is the code snippet that needs to be changed:
+Here is the code snippet that needs to be changed: Google "how to send emails from ESP32 to a gmail account", and follow the directions. 
 
 #define WIFI_SSID        "xxxxx"
 #define WIFI_PASSWORD    "xxxxx"
@@ -44,9 +46,7 @@ Here is the code snippet that needs to be changed:
 #define AUTHOR_PASSWORD  "xxxxx"        // Gmail APP password (spaces removed — Google only displays them in groups)
 #define RECIPIENT_EMAIL  "xxxxx@gmail.com"
 
-Google "how to send emails from ESP32 to a gmail account", and follow the directions. 
-
-To view the files, the best application is the VLC Media Player. It presents the .avi file right away.  Other media players may complain that they don't support the format. 
+To view the files once emailed, the best application is the VLC Media Player. It presents the .avi file right away.  Other media players may complain that they don't support the format. (I use thunderbird email app, and it's simple to open the file in VLC). 
 
 Good luck! 
 
