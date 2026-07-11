@@ -46,6 +46,8 @@ Here is the code snippet that needs to be changed:
 
 Google "how to send emails from ESP32 to a gmail account", and follow the directions. 
 
+To view the files, the best application is the VLC Media Player. It presents the .avi file right away.  Other media players may complain that they don't support the format. 
+
 Good luck! 
 
 
