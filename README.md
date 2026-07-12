@@ -30,12 +30,14 @@ I provide files for 2 projects that use the OV5460 camera (though any other coul
    Note that instead of the button, you can use a motion sensor or some other trigger. Also you can change the
    4 second duration in the code by searching on "4 seconds"
 
-files provided for each of 2 VCS project are: the main.cpp (in the src folder), and the platformio file
+Files provided for each of 2 VCS project are: the main.cpp (in the src folder), and the platformio file
 
-Once you create a project in VCS (e.g. calling it email4secVideoOnReset), open the src/mail.cpp file, and copy one of the 2 .cpp files in this github posting.  e.g. main_email4secVideoOnReset.cpp - open it up in a text editor, copy it, and paste it into the new VCS mail.cpp file.  Then do the same for the platform.io file - copy/paste the github posting. 
+Once you create a project in VCS (e.g. calling it email4secVideoOnReset), open the src/main.cpp file, and copy/paste one of the 2 .cpp files found in this github posting.  e.g. main_email4secVideoOnReset.cpp - open it up in a text editor, copy it, and paste it into the new VCS mail.cpp file.  Then do the same for the platform.io file - copy/paste the github posting. 
 
 You must put in the necessary WiFi SSID and passwords for your environment, and provide the email credentials.
-Here is the code snippet that needs to be changed: Google "how to send emails from ESP32 to a gmail account", and follow the directions. 
+Here is the code snippet that needs to be changed: 
+
+****** First Google "how to send emails from ESP32 to a gmail account", and follow the directions.  ******
 
 #define WIFI_SSID        "xxxxx"
 #define WIFI_PASSWORD    "xxxxx"
@@ -47,6 +49,8 @@ Here is the code snippet that needs to be changed: Google "how to send emails fr
 #define RECIPIENT_EMAIL  "xxxxx@gmail.com"
 
 To view the files once emailed, the best application is the VLC Media Player. It presents the .avi file right away.  Other media players may complain that they don't support the format. (I use thunderbird email app, and it's simple to open the file in VLC). 
+
+The pushbutton is active lo, meaning that one side is connected to a pull-up resistor (e.g. 10K), and the ESP32 GPIO43, while the other pin of the push button is connected to ground.  The LED is active hi, meaning that it's + side (the anode) is connected to the ESP32 GPIO6 and the negative side is connected to a resistor to ground (e.g. 330 ohms).  These GPIO numbers for for the XIAO ESP32S3-sense.  You might need to pick other GPIOs for other devices like the ESP32-CAM.  
 
 Good luck! 
 
